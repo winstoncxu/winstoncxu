@@ -65,6 +65,10 @@ def _interior(fit: dict[str, int], x: float, top: float, w: float, h: float) -> 
         y -= 18 * SCALE
         els.append(f'<rect x="{x + 6:.1f}" y="{y:.1f}" width="{w - 12:.1f}" height="{16 * SCALE:.1f}" '
                    f'fill="#e7dccb" stroke="#a98f6a"/>')
+    for _ in range(fit.get("wire basket", 0)):
+        y -= 22 * SCALE
+        els.append(f'<rect x="{x + 6:.1f}" y="{y:.1f}" width="{w - 12:.1f}" height="{18 * SCALE:.1f}" '
+                   f'fill="none" stroke="#777" stroke-dasharray="2 3"/>')
     for _ in range(fit.get("pull-out shoe shelf", 0)):
         y -= 22 * SCALE
         els.append(f'<line x1="{x + 6:.1f}" y1="{y:.1f}" x2="{x + w - 6:.1f}" y2="{y + 8:.1f}" '

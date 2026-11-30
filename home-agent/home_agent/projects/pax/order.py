@@ -66,7 +66,8 @@ def build_items(d: Design, country: str = "us") -> list[LineItem]:
         for k, q in f.fittings.items():
             fit[(k, f.width)] += q
     for (k, w), q in sorted(fit.items()):
-        items.append(LineItem(C.FITTING_PRODUCT[k], f"{w}x{dp} cm" if k != "clothes rail" else f"{w} cm", q))
+        note = "check whether pull-out rails are sold separately" if k == "wire basket" else ""
+        items.append(LineItem(C.FITTING_PRODUCT[k], f"{w}x{dp} cm" if k != "clothes rail" else f"{w} cm", q, note))
 
     if d.filler:
         items.append(LineItem("PAX cover panel", "", 1,

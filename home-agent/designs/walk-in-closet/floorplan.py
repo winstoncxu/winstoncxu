@@ -22,7 +22,7 @@ def frame(x, y, d, l, label):
     el.append(f'<text x="{cx}" y="{cy}" text-anchor="middle" transform="rotate(-90 {cx} {cy})">{label}</text>')
 
 
-frame(0, 0, 58, 100, "58 deep · drawers + shelves")
+frame(0, 0, 58, 100, "58 deep · drawers + baskets")
 frame(0, 100, 58, 100, "58 deep · double hanging")
 frame(W - 35, 0, 35, 100, "35 deep · shelves")
 frame(W - 58, 100, 58, 100, "58 deep · double hanging")

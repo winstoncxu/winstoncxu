@@ -94,6 +94,18 @@ INTERIORS: dict[str, dict] = {
         201: {"shelf": 5},
         236: {"shelf": 6},
     },
+    "drawers_baskets": {
+        "label": "Pull-out drawers + wire baskets (open, no doors)",
+        "needs_full_depth": True,
+        201: {"drawer": 2, "wire basket": 2, "shelf": 2},
+        236: {"drawer": 2, "wire basket": 3, "shelf": 2},
+    },
+    "baskets": {
+        "label": "Pull-out wire baskets + shelf",
+        "needs_full_depth": True,
+        201: {"wire basket": 4, "shelf": 2},
+        236: {"wire basket": 5, "shelf": 2},
+    },
     "shoes": {
         "label": "Pull-out shoe shelves + shelves",
         "needs_full_depth": True,
@@ -106,6 +118,7 @@ FITTING_PRODUCT = {
     "clothes rail": "KOMPLEMENT clothes rail",
     "shelf": "KOMPLEMENT shelf",
     "drawer": "KOMPLEMENT drawer",
+    "wire basket": "KOMPLEMENT pull-out wire basket",
     "pull-out shoe shelf": "KOMPLEMENT pull-out shoe shelf",
 }
 
