@@ -1,44 +1,34 @@
-# Walk-in closet: PAX plan (draft, pending 4 confirmations)
+# Walk-in closet: PAX plan
 
-**Room:** 84" deep (door wall to back wall) x 71" wide, 29" door. Crawl-space hatch under the
-current dresser at the back wall: must stay clear, nothing on top of it.
+**Room:** 84" deep (entry to back wall) x 71" wide, 29" opening with a sliding door outside.
+Ceiling slopes from 91" (left wall) to 100" (right wall).
+Crawl-space cover against the back wall, 31" wide: its edges are 25" from the left wall and
+15" from the right wall. It must stay clear, with nothing on top.
 
-## Recommendation: Option A, PAX on both side walls, open (no doors)
+## Layout (top view: `floorplan.svg`)
 
-- Back wall stays empty (crawl space). The dresser goes; drawers move into PAX.
-- **201 cm (79") tall frames, not 236 cm.** PAX frames are assembled lying flat; a 236 cm
-  frame needs about 93" of floor and the closet is 84", even diagonally. An assembled frame
-  also won't fit through the door. The ~17" above the frames holds bins or a carry-on lying flat.
-- 2 x 100 cm frames per side (79" of wall), pushed into the back corners; ~4.5" spare at the front.
-- No doors: in a walk-in, a 25" aisle leaves no room for hinged doors to swing, and you see everything.
+All frames are 201 cm (79") tall: a 236 cm frame can't be laid flat to assemble in an 84" room.
+No doors (open walk-in).
 
-| Wall | Frame (back) | Frame (front) |
+| Wall | Back half (by the crawl space) | Front half |
 |---|---|---|
-| Left | Double hanging (shirts, jackets) | Double hanging |
-| Right | 3 drawers + shelves (replaces dresser) | Long hanging (coats, long items) |
+| Left (58 cm / 22.8" deep) | 100 cm: 3 drawers + 3 shelves | 100 cm: double hanging |
+| Right | 100 cm, **35 cm / 13.8" deep**: 5 shelves (folded, shoes, bins) | 100 cm, 58 cm deep: double hanging |
 
-About 5 m (16 ft) of hanging rail, 3 large drawers, 6 shelves.
+- The left frame stops 2" short of the cover. The right back frame is shallow so it clears
+  the cover (1" spare); the full-depth right frame starts 39" from the back wall.
+- Clear floor: 34" in the back half (cover fully open), 25" in the front half.
+- About 13 ft of hanging rail, 3 drawers (replace the dresser), 8 shelves.
+- 12" (left) to 21" (right) above the frames for bins or a carry-on.
 
-**Option B** (roomier): right side 35 cm (14") shallow shelves only. Aisle 34" instead of 25",
-but no hanging or drawers on the right.
+## Shopping list: `shopping-list.md`
 
-## Shopping list, Option A
+3 x PAX frame 100x58x201, 1 x PAX frame 100x35x201, 4 x KOMPLEMENT clothes rail 100,
+3 x KOMPLEMENT drawer 100x58, 5 x KOMPLEMENT shelf 100x58, 5 x KOMPLEMENT shelf 100x35,
+plus wall anchors. Optional: pull-out tie/belt hanger, drawer dividers.
 
-| Qty | Item |
-|---|---|
-| 4 | PAX frame 100x58x201 cm |
-| 5 | KOMPLEMENT clothes rail 100 cm |
-| 3 | KOMPLEMENT drawer 100x58 cm |
-| 6 | KOMPLEMENT shelf 100x58 cm |
-| opt. | KOMPLEMENT pull-out tie/belt hanger, drawer dividers |
-| check | Wall anchors for your wall type |
+## Still to confirm
 
-Per-side detail with ikea.com links: `pax/A-left-order.md`, `pax/A-right-order.md`.
-Drawings: `floorplan.svg`, `pax/A-left.svg`, `pax/A-right.svg`.
-
-## To confirm before ordering
-
-1. Crawl-space hatch size and distance from the side walls (A leaves a 25" gap at the back).
-2. Which way the closet door swings, and the wall width on each side of the door opening.
-3. Ceiling height (assumed 96").
-4. Baseboard thickness.
+1. How far the cover reaches out from the back wall (must be under 39" for the right
+   front frame).
+2. Baseboard thickness: the right back frame has only 1" to spare beside the cover.

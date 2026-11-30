@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 308 638" font-family="system-ui, sans-serif" font-size="12">
+<rect width="100%" height="100%" fill="#fff"/>
+<rect x="50" y="50" width="208.3" height="508.0" fill="#f4f1ec" stroke="#888"/>
+<rect x="54.1" y="155.6" width="200.0" height="402.4" fill="#fff" stroke="#333" stroke-width="2"/>
+<line x1="56.1" y1="222.7" x2="252.1" y2="222.7" stroke="#999" stroke-width="2"/>
+<line x1="56.1" y1="289.7" x2="252.1" y2="289.7" stroke="#999" stroke-width="2"/>
+<line x1="56.1" y1="356.8" x2="252.1" y2="356.8" stroke="#999" stroke-width="2"/>
+<line x1="56.1" y1="423.9" x2="252.1" y2="423.9" stroke="#999" stroke-width="2"/>
+<line x1="56.1" y1="490.9" x2="252.1" y2="490.9" stroke="#999" stroke-width="2"/>
+<text x="154.1" y="576.0" text-anchor="middle">1: 100 cm</text>
+<text x="50" y="32" font-size="14" font-weight="600">1 frames (100 cm), 201 cm tall, 35 cm deep, open doors, 3.6 cm left over</text>
+<text x="50" y="630" fill="#666">Wall 104.1 cm (41.0 in) x ceiling 254 cm (100.0 in). Blue dashed = doors.</text>
+</svg>
