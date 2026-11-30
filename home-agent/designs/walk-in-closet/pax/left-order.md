@@ -15,11 +15,11 @@ Wall 213.4 cm (84.0 in), ceiling 231.1 cm (91.0 in), depth available 63.5 cm (25
 
 | Qty | Product | Size | Note |
 |---|---|---|---|
-| 2 | [PAX wardrobe frame](https://www.ikea.com/us/en/search/?q=PAX+wardrobe+frame+100x58x201+cm) | 100x58x201 cm | white / white stained oak / dark grey: pick one |
-| 2 | [KOMPLEMENT clothes rail](https://www.ikea.com/us/en/search/?q=KOMPLEMENT+clothes+rail+100+cm) | 100 cm |  |
-| 2 | [KOMPLEMENT drawer](https://www.ikea.com/us/en/search/?q=KOMPLEMENT+drawer+100x58+cm) | 100x58 cm |  |
-| 3 | [KOMPLEMENT shelf](https://www.ikea.com/us/en/search/?q=KOMPLEMENT+shelf+100x58+cm) | 100x58 cm |  |
-| 2 | [KOMPLEMENT pull-out wire basket](https://www.ikea.com/us/en/search/?q=KOMPLEMENT+pull-out+wire+basket+100x58+cm) | 100x58 cm | check whether pull-out rails are sold separately |
+| 2 | [PAX wardrobe frame, white stained oak effect](https://www.ikea.com/us/en/search/?q=PAX+wardrobe+frame%2C+white+stained+oak+effect+100x58x201+cm) | 100x58x201 cm |  |
+| 2 | [KOMPLEMENT clothes rail, white](https://www.ikea.com/us/en/search/?q=KOMPLEMENT+clothes+rail%2C+white+100+cm) | 100 cm | metal part: not made in wood finishes |
+| 2 | [KOMPLEMENT drawer, white stained oak effect](https://www.ikea.com/us/en/search/?q=KOMPLEMENT+drawer%2C+white+stained+oak+effect+100x58+cm) | 100x58 cm |  |
+| 3 | [KOMPLEMENT shelf, white stained oak effect](https://www.ikea.com/us/en/search/?q=KOMPLEMENT+shelf%2C+white+stained+oak+effect+100x58+cm) | 100x58 cm |  |
+| 2 | [KOMPLEMENT pull-out wire basket, white](https://www.ikea.com/us/en/search/?q=KOMPLEMENT+pull-out+wire+basket%2C+white+100x58+cm) | 100x58 cm | check whether pull-out rails are sold separately; metal part: not made in wood finishes |
 | 1 | [PAX cover panel](https://www.ikea.com/us/en/search/?q=PAX+cover+panel) |  | pick the size for 201 cm frames; cut it into a filler strip for the gap |
 | check | Wall anchors/screws |  | for your wall type; not included with frames |
 

@@ -42,12 +42,17 @@ def ikea_search_url(query: str, country: str = "us") -> str:
     return f"https://www.ikea.com/{locale}/search/?q={quote_plus(query)}"
 
 
-def build_items(d: Design, country: str = "us") -> list[LineItem]:
+def build_items(d: Design, country: str = "us", finish: str | None = None) -> list[LineItem]:
+    """finish: frame/shelf/drawer colour from catalog.FINISHES (None = user still to choose)."""
+    if finish is not None and finish not in C.FINISHES:
+        raise ValueError(f"Unknown finish {finish!r}; choose from {sorted(C.FINISHES)}")
+    metal = C.FINISHES[finish]["metal"] if finish else None
     items: list[LineItem] = []
     h, dp = d.height, d.depth
 
     for w, n in sorted(Counter(f.width for f in d.frames).items()):
-        items.append(LineItem("PAX wardrobe frame", f"{w}x{dp}x{h} cm", n, "white / white stained oak / dark grey: pick one"))
+        items.append(LineItem(f"PAX wardrobe frame{', ' + finish if finish else ''}", f"{w}x{dp}x{h} cm", n,
+                              "" if finish else f"pick a finish: {', '.join(C.FINISHES)}"))
 
     if d.door_mode == "hinged":
         doors = sum(f.doors for f in d.frames)
@@ -67,7 +72,11 @@ def build_items(d: Design, country: str = "us") -> list[LineItem]:
             fit[(k, f.width)] += q
     for (k, w), q in sorted(fit.items()):
         note = "check whether pull-out rails are sold separately" if k == "wire basket" else ""
-        items.append(LineItem(C.FITTING_PRODUCT[k], f"{w}x{dp} cm" if k != "clothes rail" else f"{w} cm", q, note))
+        colour = (metal if k in C.METAL_PARTS else finish) if finish else None
+        if colour and k in C.METAL_PARTS:
+            note = (note + "; " if note else "") + "metal part: not made in wood finishes"
+        name = C.FITTING_PRODUCT[k] + (f", {colour}" if colour else "")
+        items.append(LineItem(name, f"{w}x{dp} cm" if k != "clothes rail" else f"{w} cm", q, note))
 
     if d.filler:
         items.append(LineItem("PAX cover panel", "", 1,

@@ -92,11 +92,14 @@ def pax_render(name: str = "design", *, out: Path) -> str:
     return json.dumps({"ok": True, "file": str(path)})
 
 
-def pax_build_order(name: str = "design", country: str = "us", *, out: Path) -> str:
+def pax_build_order(name: str = "design", country: str = "us", finish: str | None = None, *, out: Path) -> str:
     d = _DESIGNS.get(name)
     if d is None:
         return json.dumps({"ok": False, "error": f"No design named {name!r}; call pax_design first."})
-    items = build_items(d, country)
+    try:
+        items = build_items(d, country, finish)
+    except ValueError as e:
+        return json.dumps({"ok": False, "error": str(e)})
     md = _out_dir(out) / f"{name}-order.md"
     csv_path = _out_dir(out) / f"{name}-order.csv"
     md.write_text(to_markdown(d, items, country))
@@ -170,6 +173,8 @@ TOOL_SCHEMAS = [
             "properties": {
                 "name": {"type": "string"},
                 "country": {"type": "string", "description": "Two-letter country code, e.g. us, ca, gb, de."},
+                "finish": {"type": "string", "enum": list(C.FINISHES),
+                           "description": "Colour for frames, shelves and drawers. Omit if the user hasn't chosen."},
             },
             "required": [],
             "additionalProperties": False,

@@ -23,6 +23,8 @@ All frames are 201 cm (79") tall: a 236 cm frame can't be laid flat to assemble 
 
 ## Shopping list: `shopping-list.md`
 
+Finish: **white stained oak effect** (preferred); alternative **brown stained ash effect** (darkest wood look, closest to walnut). Wire baskets and rails are metal, white for the oak version.
+
 3 x PAX frame 100x58x201, 1 x PAX frame 100x35x201, 4 x KOMPLEMENT clothes rail 100,
 2 x KOMPLEMENT drawer 100x58, 2 x KOMPLEMENT pull-out wire basket 100x58,
 4 x KOMPLEMENT shelf 100x58, 5 x KOMPLEMENT shelf 100x35, plus wall anchors. No doors, hinges or handles. Optional: pull-out tie/belt hanger, drawer dividers.

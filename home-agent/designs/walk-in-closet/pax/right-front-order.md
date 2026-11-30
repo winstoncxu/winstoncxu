@@ -14,9 +14,9 @@ Wall 109.2 cm (43.0 in), ceiling 254 cm (100.0 in), depth available 66 cm (26.0 
 
 | Qty | Product | Size | Note |
 |---|---|---|---|
-| 1 | [PAX wardrobe frame](https://www.ikea.com/us/en/search/?q=PAX+wardrobe+frame+100x58x201+cm) | 100x58x201 cm | white / white stained oak / dark grey: pick one |
-| 2 | [KOMPLEMENT clothes rail](https://www.ikea.com/us/en/search/?q=KOMPLEMENT+clothes+rail+100+cm) | 100 cm |  |
-| 1 | [KOMPLEMENT shelf](https://www.ikea.com/us/en/search/?q=KOMPLEMENT+shelf+100x58+cm) | 100x58 cm |  |
+| 1 | [PAX wardrobe frame, white stained oak effect](https://www.ikea.com/us/en/search/?q=PAX+wardrobe+frame%2C+white+stained+oak+effect+100x58x201+cm) | 100x58x201 cm |  |
+| 2 | [KOMPLEMENT clothes rail, white](https://www.ikea.com/us/en/search/?q=KOMPLEMENT+clothes+rail%2C+white+100+cm) | 100 cm | metal part: not made in wood finishes |
+| 1 | [KOMPLEMENT shelf, white stained oak effect](https://www.ikea.com/us/en/search/?q=KOMPLEMENT+shelf%2C+white+stained+oak+effect+100x58+cm) | 100x58 cm |  |
 | 1 | [PAX cover panel](https://www.ikea.com/us/en/search/?q=PAX+cover+panel) |  | pick the size for 201 cm frames; cut it into a filler strip for the gap |
 | check | Wall anchors/screws |  | for your wall type; not included with frames |
 

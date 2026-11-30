@@ -122,6 +122,18 @@ FITTING_PRODUCT = {
     "pull-out shoe shelf": "KOMPLEMENT pull-out shoe shelf",
 }
 
+# Finishes (names as IKEA uses them; the range differs by country, so verify).
+# Frames, shelves and drawers share wood-look finishes; wire baskets and rails
+# come in fewer colours, so they get the closest neutral.
+FINISHES = {
+    "white": {"metal": "white"},
+    "white stained oak effect": {"metal": "white"},
+    "brown stained ash effect": {"metal": "dark grey"},
+    "black-brown": {"metal": "dark grey"},
+    "dark grey": {"metal": "dark grey"},
+}
+METAL_PARTS = ("clothes rail", "wire basket", "pull-out shoe shelf")
+
 CM_PER_INCH = 2.54
 
 

@@ -130,3 +130,14 @@ def test_small_room_forces_short_frames():
     assert any("assembled lying flat" in n for n in d.notes)
     with pytest.raises(PlanError, match="assembled"):
         plan(M(wall_width=150, room_length=150, room_width=150))
+
+
+def test_finish_applies_to_wood_parts_only():
+    d = plan(M(wall_width=210), door_mode="open", frame_widths=[100, 100],
+             interiors=["drawers_baskets", "double_hang"])
+    names = [i.product for i in build_items(d, "us", "white stained oak effect")]
+    assert "PAX wardrobe frame, white stained oak effect" in names
+    assert "KOMPLEMENT drawer, white stained oak effect" in names
+    assert "KOMPLEMENT pull-out wire basket, white" in names
+    with pytest.raises(ValueError):
+        build_items(d, "us", "walnut")
