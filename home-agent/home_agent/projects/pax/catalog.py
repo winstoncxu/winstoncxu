@@ -49,6 +49,17 @@ def tilt_up_clearance(height_nominal: int, depth: int) -> float:
 TIGHT_TILT_MARGIN = 3.0
 
 
+def fits_on_floor(length: float, width: float, room_a: float, room_b: float) -> bool:
+    """Can a length x width rectangle (a frame lying flat) fit on an a x b floor, at any angle?"""
+    for a, b in ((room_a, room_b), (room_b, room_a)):
+        for deg in range(0, 91):
+            t = math.radians(deg)
+            if (length * math.cos(t) + width * math.sin(t) <= a and
+                    length * math.sin(t) + width * math.cos(t) <= b):
+                return True
+    return False
+
+
 # --- Interior templates (KOMPLEMENT fittings) -------------------------------
 # Each template lists fittings per frame, by frame height.
 # "needs_full_depth": drawers / pull-outs only come for 58 cm deep frames.

@@ -20,6 +20,8 @@ Goal: design the best PAX wardrobe for the user's wall and produce an order-read
 1. Interview briefly. You need: wall width, floor-to-ceiling height (lowest point,
    note sloped ceilings, beams, crown moulding), how far out the wardrobe may stick
    (available depth), free floor in front (for door swing), baseboard depth/height,
+   the room's floor size if it's small (walk-in closets: frames are built lying flat),
+   the entry door's width, which way it swings and where it sits,
    obstacles (outlets, switches, vents, windows, door frames, radiators), and what
    they store (long vs. short hanging, folded, drawers, shoes, who uses it). Ask
    for the measurement unit. Ask for everything in one message; don't drip-feed.
@@ -52,6 +54,8 @@ def pax_design(
     unit: str = "cm",
     side_gap: float | None = None,
     baseboard_depth: float = 0,
+    room_length: float | None = None,
+    room_width: float | None = None,
     door_mode: str = "auto",
     priorities: list[str] | None = None,
     interiors: list[str] | None = None,
@@ -68,6 +72,8 @@ def pax_design(
             front_clearance=front_clearance,
             side_gap=side_gap,
             baseboard_depth=baseboard_depth,
+            room_length=room_length,
+            room_width=room_width,
         )
         d = plan(m, door_mode=door_mode, priorities=priorities, interiors=interiors,
                  frame_widths=frame_widths_cm, door_style=door_style)
@@ -127,6 +133,8 @@ TOOL_SCHEMAS = [
                 "unit": {"type": "string", "enum": ["cm", "mm", "in", "ft"]},
                 "side_gap": {"type": "number", "description": "Gap to keep at each end, in the same unit. Default 1 cm."},
                 "baseboard_depth": {"type": "number", "description": "Skirting board thickness if it stays, same unit. 0 if removed/none."},
+                "room_length": {"type": "number", "description": "Room floor length, same unit. Pass for small rooms/closets: frames are assembled lying flat, so a tall frame may not be buildable in a small room."},
+                "room_width": {"type": "number", "description": "Room floor width, same unit."},
                 "door_mode": {"type": "string", "enum": ["auto", "hinged", "sliding", "open"]},
                 "priorities": {"type": "array", "items": {"type": "string", "enum": _INTERIOR_ENUM},
                                "description": "Interior types in order of importance; widest frames get the first."},

@@ -24,6 +24,9 @@ class Measurements:
     side_gap: float = 1.0          # min gap kept at each end (walls aren't plumb), cm
     baseboard_depth: float = 0.0   # skirting board thickness, cm (0 = none)
     baseboard_height: float = 0.0  # skirting board height, cm
+    # Floor where frames get assembled (lying flat). 0 = unknown / plenty of room.
+    room_length: float = 0.0
+    room_width: float = 0.0
 
     @classmethod
     def from_units(cls, unit: str = "cm", **values: float) -> "Measurements":
@@ -73,10 +76,18 @@ class PlanError(ValueError):
 
 # --- helpers ------------------------------------------------------------------
 
-def _pick_height(m: Measurements, depth: int) -> tuple[int, list[str]]:
+def _pick_height(m: Measurements, depth: int, widest: int = 100) -> tuple[int, list[str]]:
     notes = []
     for h in (236, 201):
         need = C.tilt_up_clearance(h, depth)
+        if m.room_length and m.room_width and not C.fits_on_floor(
+                C.FRAME_HEIGHTS[h], widest, m.room_length, m.room_width):
+            notes.append(
+                f"A {h} cm frame is assembled lying flat and needs a {C.FRAME_HEIGHTS[h]:.0f} x {widest} cm "
+                f"patch of floor; the room ({C.fmt_len(m.room_length)} x {C.fmt_len(m.room_width)}) "
+                f"is too small even diagonally, and an assembled frame won't fit through a standard door."
+            )
+            continue
         if m.ceiling_height >= need:
             if m.ceiling_height - need < C.TIGHT_TILT_MARGIN:
                 notes.append(
@@ -90,6 +101,8 @@ def _pick_height(m: Measurements, depth: int) -> tuple[int, list[str]]:
                     f"(needs {C.fmt_len(C.tilt_up_clearance(236, depth))}); using 201 cm frames."
                 )
             return h, notes
+    if notes:
+        raise PlanError(" ".join(notes) + " No PAX height can be assembled here.")
     raise PlanError(
         f"Ceiling {C.fmt_len(m.ceiling_height)} is too low to stand up even a 201 cm PAX frame "
         f"(needs {C.fmt_len(C.tilt_up_clearance(201, depth))}). Consider a different system."
@@ -234,7 +247,8 @@ def plan(
             f"frames {C.fmt_len(bb)} off the wall (already subtracted from usable depth)."
         )
 
-    height, hnotes = _pick_height(m, depth)
+    widest = max(frame_widths) if frame_widths else 100
+    height, hnotes = _pick_height(m, depth, widest)
     notes += hnotes
 
     # Widths ---------------------------------------------------------------------

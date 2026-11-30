@@ -121,3 +121,12 @@ def test_agent_loop_runs_tools(tmp_path, monkeypatch):
     result = agent.messages[2]["content"][0]  # user turn, assistant tool_use, tool results
     assert result["type"] == "tool_result" and json.loads(result["content"])["ok"]
     assert calls[0]["model"] == "claude-opus-5-5"
+
+
+def test_small_room_forces_short_frames():
+    # 84" x 71" walk-in closet: a 236 cm frame can't be laid flat to assemble it.
+    d = plan(M(wall_width=213, ceiling_height=244, room_length=213.4, room_width=180.3))
+    assert d.height == 201
+    assert any("assembled lying flat" in n for n in d.notes)
+    with pytest.raises(PlanError, match="assembled"):
+        plan(M(wall_width=150, room_length=150, room_width=150))
