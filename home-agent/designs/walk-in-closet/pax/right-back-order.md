@@ -1,6 +1,6 @@
 # PAX wardrobe: design and shopping list
 
-**Layout:** 1 frames (100 cm), 201 cm tall, 35 cm deep, open doors, 3.6 cm left over
+**Layout:** 1 frames (100 cm), 201 cm tall, 35 cm deep, no doors, 3.6 cm left over
 
 Wall 104.1 cm (41.0 in), ceiling 254 cm (100.0 in), depth available 38.1 cm (15.0 in), clear in front 63.5 cm (25.0 in).
 

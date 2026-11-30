@@ -65,7 +65,7 @@ class Design:
         widths = " + ".join(str(f.width) for f in self.frames)
         return (
             f"{len(self.frames)} frames ({widths} cm), {self.height} cm tall, "
-            f"{self.depth} cm deep, {self.door_mode} doors, "
+            f"{self.depth} cm deep, {'no doors' if self.door_mode == 'open' else self.door_mode + ' doors'}, "
             f"{self.leftover:.1f} cm left over"
         )
 

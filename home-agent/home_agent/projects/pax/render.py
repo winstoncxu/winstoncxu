@@ -52,7 +52,7 @@ def render_svg(d: Design) -> str:
     out.append(f'<text x="{PAD}" y="{PAD - 18}" font-size="14" font-weight="600">'
                f'{d.summary()}</text>')
     out.append(f'<text x="{PAD}" y="{H - 8:.0f}" fill="#666">Wall {C.fmt_len(wall_w)} x '
-               f'ceiling {C.fmt_len(ceil)}. Blue dashed = doors.</text>')
+               f'ceiling {C.fmt_len(ceil)}.' + (' Blue dashed = doors.' if d.door_mode != 'open' else ' Open frames, no doors. Dotted = pull-out wire baskets.') + '</text>')
     out.append("</svg>")
     return "\n".join(out)
 

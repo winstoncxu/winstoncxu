@@ -6,6 +6,6 @@
 <line x1="65.2" y1="231.6" x2="253.2" y2="231.6" stroke="#555" stroke-width="3"/>
 <line x1="65.2" y1="402.8" x2="253.2" y2="402.8" stroke="#555" stroke-width="3"/>
 <text x="159.2" y="576.0" text-anchor="middle">1: 100 cm</text>
-<text x="50" y="32" font-size="14" font-weight="600">1 frames (100 cm), 201 cm tall, 58 cm deep, open doors, 8.7 cm left over</text>
-<text x="50" y="630" fill="#666">Wall 109.2 cm (43.0 in) x ceiling 254 cm (100.0 in). Blue dashed = doors.</text>
+<text x="50" y="32" font-size="14" font-weight="600">1 frames (100 cm), 201 cm tall, 58 cm deep, no doors, 8.7 cm left over</text>
+<text x="50" y="630" fill="#666">Wall 109.2 cm (43.0 in) x ceiling 254 cm (100.0 in). Open frames, no doors. Dotted = pull-out wire baskets.</text>
 </svg>
