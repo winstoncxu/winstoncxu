@@ -1,9 +1,9 @@
-# Walk-in closet: PAX plan
+# Walk-in closet: PAX plan (final, ready to order)
 
 **Room:** 84" deep (entry to back wall) x 71" wide, 29" opening with a sliding door outside.
 Ceiling slopes from 91" (left wall) to 100" (right wall).
-Crawl-space cover against the back wall, 31" wide: its edges are 25" from the left wall and
-15" from the right wall. It must stay clear, with nothing on top.
+Crawl-space cover against the back wall, 31" wide x 24.5" deep: its edges are 25" from the left
+wall and 15" from the right wall. Baseboards are 1" thick. It must stay clear, with nothing on top.
 
 ## Layout (top view: `floorplan.svg`)
 
@@ -29,8 +29,26 @@ Finish: **white stained oak effect** (preferred); alternative **brown stained as
 2 x KOMPLEMENT drawer 100x58, 2 x KOMPLEMENT pull-out wire basket 100x58,
 4 x KOMPLEMENT shelf 100x58, 5 x KOMPLEMENT shelf 100x35, plus wall anchors. No doors, hinges or handles. Optional: pull-out tie/belt hanger, drawer dividers.
 
-## Still to confirm
+## Before installing
 
-1. How far the cover reaches out from the back wall (must be under 39" for the right
-   front frame).
-2. Baseboard thickness: the right back frame has only 1" to spare beside the cover.
+1. **Remove about 40" of baseboard on the right wall, from the back corner forward**, behind
+   the shallow frame. With the baseboard in place, that frame would sit only 0.2" from the cover;
+   without it, 1.2". (Optional: remove the baseboard behind all frames to gain 1" of aisle each side.)
+2. Empty the closet and take out the dresser, so the floor is clear to lay the frames flat
+   for assembly (79" frames need 79" x 40" of floor).
+3. Find studs and anchor every frame to the wall.
+
+## Fit check (with 1" baseboard)
+
+| Frame | Distance from wall | Clearance to cover |
+|---|---|---|
+| Left back, 58 cm | 23.8" | 1.2" |
+| Right back, 35 cm (baseboard removed) | 13.8" | 1.2" |
+| Right front, 58 cm | starts 39.4" from back wall | cover ends at 24.5": 15" clear |
+
+Clear floor: about 32" in the back half, 23" in the front half (25" if baseboards are removed).
+
+## Ordering
+
+US prices weren't available online at planning time; check each link in `shopping-list.md`
+on ikea.com/us, add to cart, choose delivery (and IKEA assembly if wanted), then check out.

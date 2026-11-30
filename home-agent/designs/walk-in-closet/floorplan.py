@@ -3,7 +3,7 @@ S = 3.5
 IN = 2.54
 L, W = 84 * IN, 71 * IN
 HATCH_X0, HATCH_X1 = 25 * IN, W - 15 * IN   # user-measured: 25" from left wall, 15" from right wall
-HATCH_D = 30 * IN                           # depth from back wall: NOT measured yet (assumed 30")
+HATCH_D = 24.5 * IN                         # user-measured depth from back wall
 DOOR = 29 * IN
 
 el = [f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W*S+300} {L*S+130}" font-family="system-ui,sans-serif" font-size="13">',
@@ -13,7 +13,7 @@ el = [f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W*S+300} {L*S+130}
       f'<rect width="{W*S}" height="{L*S}" fill="#f4f1ec" stroke="#333" stroke-width="3"/>',
       f'<rect x="{HATCH_X0*S}" y="0" width="{(HATCH_X1-HATCH_X0)*S}" height="{HATCH_D*S}" fill="#fde2e2" stroke="#d33" stroke-dasharray="6 4"/>',
       f'<text x="{(HATCH_X0+HATCH_X1)/2*S}" y="{HATCH_D*S/2}" text-anchor="middle" fill="#b00">crawl-space cover 31" wide</text>',
-      f'<text x="{(HATCH_X0+HATCH_X1)/2*S}" y="{HATCH_D*S/2+16}" text-anchor="middle" fill="#b00">depth not measured: keep clear</text>']
+      f'<text x="{(HATCH_X0+HATCH_X1)/2*S}" y="{HATCH_D*S/2+16}" text-anchor="middle" fill="#b00">24.5" deep: keep clear</text>']
 
 
 def frame(x, y, d, l, label):
